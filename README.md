@@ -1,4 +1,4 @@
-# Gabriela Perez 👩‍💻
+# Gabriela Perez 
 
 ### Desenvolvedora Back-end Python
 
@@ -6,7 +6,7 @@ Desenvolvimento de aplicações, integração de APIs REST e automação de proc
 
 ---
 
-### 🛠️ Tecnologias
+###  Tecnologias
 
 **Back-end**
 
@@ -30,7 +30,7 @@ Desenvolvimento de aplicações, integração de APIs REST e automação de proc
 
 ---
 
-### 🚀 Projetos em destaque
+###  Projetos em destaque
 
 **Gerador de E-mails**
 
@@ -50,6 +50,6 @@ Aplicação em Python para gerenciamento de livros e manipulação de dados.
 
 ---
 
-### 📫 Contato
+###  Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielapzsouza/)
